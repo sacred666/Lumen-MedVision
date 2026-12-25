@@ -1,0 +1,68 @@
+/* 曦界智影 · Lumen UI 2.0 全局设计变量（Design Tokens） */
+:root {
+  /* 背景与面板色阶（深海军蓝与靛紫色系） */
+  --bg-main: #10182F;
+  --bg-deep: #0D1428;
+  --bg-sidebar: #17203D;
+  --bg-panel: rgba(28, 37, 70, 0.88);
+  --bg-panel-solid: #1C2546;
+  --bg-panel-sub: rgba(34, 44, 80, 0.84);
+  --bg-panel-hover: rgba(40, 52, 92, 0.92);
+  --bg-input: rgba(16, 24, 47, 0.72);
+
+  /* 品牌紫与辅助青蓝 */
+  --accent-primary: #8257F5;
+  --accent-deep: #4932A8;
+  --accent-light: #B7A2FF;
+  --accent-cyan: #58CBE8;
+  --grad-primary: linear-gradient(135deg, #8A61FF 0%, #6342D8 58%, #4932A8 100%);
+  --grad-nav-active: linear-gradient(90deg, rgba(130, 87, 245, 0.92) 0%, rgba(88, 63, 198, 0.72) 100%);
+  --grad-bar: linear-gradient(90deg, #58CBE8 0%, #8257F5 100%);
+
+  /* 文字色阶 */
+  --text-primary: #F1F3FA;
+  --text-secondary: #A8B2CC;
+  --text-muted: #7C88A8;
+
+  /* 边框与分割线 */
+  --border-color: #344165;
+  --border-soft: rgba(52, 65, 101, 0.56);
+  --border-accent: rgba(130, 87, 245, 0.48);
+
+  /* 语义状态色（病灶保持原红色语义） */
+  --status-ok: #42D6AC;
+  --status-ok-bg: rgba(66, 214, 172, 0.14);
+  --status-warn: #F0B96A;
+  --status-warn-bg: rgba(240, 185, 106, 0.14);
+  --status-err: #F26B7A;
+  --status-err-bg: rgba(242, 107, 122, 0.14);
+  --lesion-red: #E83B3B;
+
+  /* 离线优先字体体系 */
+  --font-serif: "Noto Serif SC", "Source Han Serif SC", "Songti SC", "STSong", "SimSun", Georgia, serif;
+  --font-sans: "HarmonyOS Sans SC", "Source Han Sans SC", "Noto Sans SC", "PingFang SC", "Microsoft YaHei", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, "Liberation Mono", monospace;
+
+  /* 字号与排版 */
+  --fs-hero: clamp(38px, 3.2vw, 48px);
+  --fs-page-title: 32px;
+  --fs-h2: 18px;
+  --fs-h3: 15.5px;
+  --fs-body: 14px;
+  --fs-nav: 14px;
+  --fs-caption: 12.5px;
+  --fs-kpi: 26px;
+
+  /* 圆角与尺寸 */
+  --sidebar-width: 232px;
+  --topbar-height: 64px;
+  --radius-lg: 16px;
+  --radius-md: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+
+  /* 克制阴影 */
+  --shadow-panel: 0 12px 32px rgba(7, 11, 26, 0.38);
+  --shadow-btn: 0 6px 18px rgba(105, 68, 224, 0.34);
+  --transition: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+}

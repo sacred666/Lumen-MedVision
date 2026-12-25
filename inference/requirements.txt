@@ -1,0 +1,10 @@
+# Install PyTorch/torchvision separately from the CUDA 12.1 wheel index.
+numpy==1.24.4
+einops==0.8.2
+timm==0.4.12
+Pillow==10.4.0
+packaging
+ninja
+huggingface_hub==0.26.2
+transformers==4.46.3
+# mamba-ssm 2.2.4 is installed separately from the official prebuilt wheel by setup_remote.sh.
